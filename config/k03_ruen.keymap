@@ -151,27 +151,6 @@
             wait-ms = <0>;
             tap-ms = <30>;
         };
-
-        hello_kotify: hello_kotify {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&kp LG(LA(LC(G)))>,
-                <&macro_wait_time 50>,
-                <&kp ESC &kp ESC &kp LG(F)>,
-                <&macro_wait_time 50>,
-                <&kp K &kp O &kp T &kp I &kp F &kp Y &kp SPACE &kp S &kp E &kp R>,
-                <&macro_wait_time 300>,
-                <&kp ENTER>,
-                <&macro_wait_time 100>,
-                <&kp LS(LC(N2))>,
-                <&macro_wait_time 50>,
-                <&kp LS(G) &kp H &kp B &kp D &kp T &kp N>,
-                <&macro_wait_time 50>,
-                <&kp LS(LC(N1))>;
-
-            label = "HELLO_KOTIFY";
-        };
     };
 
     keymap {
@@ -241,7 +220,7 @@
 
         apps_nav {
             bindings = <
-&hello_kotify  &trans             &trans             &trans             &trans             &trans                                &trans              &kp RC(RS(TAB))  &kp RC(TAB)   &trans               &trans  &trans
+&trans         &trans             &trans             &trans             &trans             &trans                                &trans              &kp RC(RS(TAB))  &kp RC(TAB)   &trans               &trans  &trans
 &none          &kp LG(LC(LA(Q)))  &kp LG(LC(LA(W)))  &kp LG(LC(LA(E)))  &kp LG(LC(LA(R)))  &kp LG(LC(LA(T)))                     &kp RA(LEFT_ARROW)  &kp PAGE_DOWN    &kp PAGE_UP   &kp RA(RIGHT_ARROW)  &none   &none
 &none          &kp LG(LC(LA(A)))  &kp LG(LC(LA(S)))  &kp LG(LC(LA(D)))  &kp LG(LC(LA(F)))  &kp LG(LC(LA(G)))                     &kp LEFT            &kp DOWN_ARROW   &kp UP_ARROW  &kp RIGHT            &none   &none
 &none          &kp LG(LC(LA(Z)))  &kp LG(LC(LA(X)))  &kp LG(LC(LA(C)))  &kp LG(LC(LA(V)))  &kp LG(LS(NUMBER_5))  &none    &none  &kp LG(LEFT_ARROW)  &kp LG(DOWN)     &kp LG(UP)    &kp LG(RIGHT_ARROW)  &none   &none
